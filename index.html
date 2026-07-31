@@ -1,0 +1,1621 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>❤️ Happy 1st Love Anniversary ❤️</title>
+  
+  <!-- Google Fonts Import -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Dancing+Script:wght@400;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;600&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    /* ==========================================================================
+       1. VARIABLES & SYSTEM ROOT
+       ========================================================================== */
+    :root {
+      --color-primary: #FF4F81;    /* Rose Pink */
+      --color-secondary: #E63946;  /* Soft Red */
+      --color-gold: #FFD700;       /* Gold */
+      --color-cream: #FFF8F2;      /* Light Cream */
+      --color-burgundy: #4A1025;   /* Rich Deep Burgundy */
+      --color-burgundy-dark: #2B0614; 
+      --color-glass-bg: rgba(255, 255, 255, 0.08);
+      --color-glass-border: rgba(255, 255, 255, 0.15);
+      --font-title: 'Great Vibes', cursive;
+      --font-subtitle: 'Playfair Display', Georgia, serif;
+      --font-handwritten: 'Dancing Script', cursive;
+      --font-sans: 'Poppins', sans-serif;
+      --font-serif-body: 'Cormorant Garamond', serif;
+      --heart-a: #ff4d6d;
+      --heart-b: #ff8fa3;
+      --shadow-luxury: 0 15px 35px rgba(0, 0, 0, 0.4);
+      --shadow-gold-glow: 0 0 20px rgba(255, 215, 0, 0.2);
+      --transition-smooth: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+    }
+
+    /* ==========================================================================
+       2. RESET & BASE STYLES
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      overflow-x: hidden;
+    }
+
+    body {
+      background-color: var(--color-burgundy);
+      color: #FFFFFF;
+      font-family: var(--font-sans);
+      line-height: 1.6;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* ==========================================================================
+       3. AMBIENT BACKGROUND & PARTICLES
+       ========================================================================== */
+    .ambient-background {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: -1;
+      overflow: hidden;
+      background: linear-gradient(135deg, var(--color-burgundy-dark) 0%, var(--color-burgundy) 50%, #5E122F 100%);
+      background-size: 400% 400%;
+      animation: bg-gradient-shift 25s ease infinite;
+    }
+
+    @keyframes bg-gradient-shift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .glow-sphere {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(120px);
+      opacity: 0.18;
+      mix-blend-mode: screen;
+    }
+
+    .sphere-1 {
+      background-color: var(--color-primary);
+      width: 500px;
+      height: 500px;
+      top: -10%;
+      left: -10%;
+      animation: float-slow 18s ease-in-out infinite alternate;
+    }
+
+    .sphere-2 {
+      background-color: var(--color-gold);
+      width: 400px;
+      height: 400px;
+      bottom: 10%;
+      right: -5%;
+      animation: float-slow 22s ease-in-out infinite alternate-reverse;
+    }
+
+    .sphere-3 {
+      background-color: var(--color-secondary);
+      width: 350px;
+      height: 350px;
+      top: 40%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      animation: float-slow 15s ease-in-out infinite alternate;
+    }
+
+    .floating-hearts-container {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      pointer-events: none;
+    }
+
+    .css-heart {
+      position: absolute;
+      background-color: var(--color-primary);
+      display: inline-block;
+      height: 15px;
+      margin: 0 10px;
+      top: 0;
+      transform: rotate(-45deg);
+      width: 15px;
+      opacity: 0.3;
+    }
+
+    .css-heart:before, .css-heart:after {
+      content: "";
+      background-color: var(--color-primary);
+      border-radius: 50%;
+      height: 15px;
+      position: absolute;
+      width: 15px;
+    }
+
+    .css-heart:before { top: -8px; left: 0; }
+    .css-heart:after { left: 8px; top: 0; }
+
+    .h-1 { left: 10%; top: 80%; animation: rise-up 12s linear infinite; transform: scale(0.6) rotate(-45deg); }
+    .h-2 { left: 25%; top: 90%; animation: rise-up 18s linear infinite; transform: scale(1) rotate(-45deg); }
+    .h-3 { left: 60%; top: 85%; animation: rise-up 15s linear infinite; transform: scale(0.8) rotate(-45deg); }
+    .h-4 { left: 75%; top: 95%; animation: rise-up 20s linear infinite; transform: scale(1.2) rotate(-45deg); }
+    .h-5 { left: 88%; top: 78%; animation: rise-up 14s linear infinite; transform: scale(0.5) rotate(-45deg); }
+
+    @keyframes rise-up {
+      0% { transform: translateY(100px) rotate(-45deg) scale(0.8); opacity: 0; }
+      20% { opacity: 0.4; }
+      90% { opacity: 0.4; }
+      100% { transform: translateY(-110vh) rotate(-25deg) scale(0.8); opacity: 0; }
+    }
+
+    @keyframes float-slow {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(50px, 30px) scale(1.15); }
+    }
+
+    /* ==========================================================================
+       4. HEART BLOOM ANIMATION ENGINE
+       ========================================================================== */
+    .burst-heart {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 20px;
+      height: 20px;
+      pointer-events: none;
+      z-index: 99999;
+      will-change: transform, opacity;
+      animation: bloom-fly var(--dur) cubic-bezier(0.2, 0.8, 0.3, 1) forwards;
+    }
+
+    @keyframes bloom-fly {
+      0% {
+        transform: translate(-50%, -50%) scale(0) rotate(0deg);
+        opacity: 1;
+      }
+      55% { opacity: 1; }
+      100% {
+        transform: translate(calc(-50% + var(--tx)), calc(-50% + var(--ty))) scale(var(--scl)) rotate(var(--rot));
+        opacity: 0;
+      }
+    }
+
+    /* Interactive Heart Bloom Component */
+    .bloom-widget-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin: 3rem 0;
+      position: relative;
+    }
+
+    .bloom-glow {
+      position: absolute;
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255,77,109,0.4), transparent 70%);
+      filter: blur(15px);
+      animation: pulse-glow 2.4s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    @keyframes pulse-glow {
+      0%, 100% { transform: scale(0.9); opacity: 0.7; }
+      50% { transform: scale(1.2); opacity: 1; }
+    }
+
+    .heart-btn {
+      position: relative;
+      background: none;
+      border: none;
+      padding: 0;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+      animation: breathe 2.4s ease-in-out infinite;
+      transform-origin: center;
+      touch-action: manipulation;
+      z-index: 2;
+    }
+
+    .heart-btn:active .heart-icon,
+    .heart-btn.tapped .heart-icon {
+      transform: scale(0.82);
+    }
+
+    .heart-icon {
+      width: 100px;
+      height: 100px;
+      transition: transform 0.15s ease;
+      filter: drop-shadow(0 0 20px rgba(255, 77, 109, 0.7));
+    }
+
+    @keyframes breathe {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.08); }
+    }
+
+    .bloom-hint {
+      margin-top: 15px;
+      color: rgba(255, 214, 224, 0.85);
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      font-family: 'Quicksand', sans-serif;
+      transition: opacity 0.6s ease;
+      text-shadow: 0 0 10px rgba(255, 79, 129, 0.5);
+    }
+
+    /* ==========================================================================
+       5. UTILITY & GLASSMORPHISM
+       ========================================================================== */
+    .glass-card {
+      background: var(--color-glass-bg);
+      backdrop-filter: blur(15px);
+      -webkit-backdrop-filter: blur(15px);
+      border: 1px solid var(--color-glass-border);
+      border-radius: 20px;
+      padding: 2.5rem;
+      box-shadow: var(--shadow-luxury);
+      transition: var(--transition-smooth);
+    }
+
+    .glass-card:hover {
+      border-color: rgba(255, 215, 0, 0.4);
+      box-shadow: 0 20px 45px rgba(255, 79, 129, 0.2), var(--shadow-gold-glow);
+      transform: translateY(-5px);
+    }
+
+    /* Scroll Reveal Animations */
+    .reveal-on-scroll {
+      opacity: 0;
+      transform: translateY(35px);
+      transition: opacity 0.8s cubic-bezier(0.25, 1, 0.5, 1), transform 0.8s cubic-bezier(0.25, 1, 0.5, 1);
+    }
+
+    .reveal-active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ==========================================================================
+       6. HEADER NAVIGATION
+       ========================================================================== */
+    .main-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.2rem 6%;
+      z-index: 100;
+      background: rgba(43, 6, 20, 0.7);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .logo {
+      font-family: var(--font-title);
+      font-size: 2.2rem;
+      font-weight: bold;
+      color: var(--color-gold);
+      text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+      cursor: pointer;
+    }
+
+    .nav-links a {
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 400;
+      margin-left: 2rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      transition: var(--transition-smooth);
+    }
+
+    .nav-links a:hover {
+      color: var(--color-primary);
+      text-shadow: 0 0 8px rgba(255, 79, 129, 0.6);
+    }
+
+    /* ==========================================================================
+       7. ENTRY OVERLAY SCREEN
+       ========================================================================== */
+    #music-start {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100vh;
+      background: rgba(25, 5, 15, 0.96);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+      gap: 20px;
+    }
+
+    #music-start button {
+      padding: 18px 42px;
+      border-radius: 50px;
+      border: 2px solid #FFD700;
+      background: linear-gradient(135deg, #FF4F81, #E63946);
+      color: white;
+      font-size: 1.25rem;
+      font-family: var(--font-sans);
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 0 30px rgba(255, 215, 0, 0.5);
+      transition: all 0.4s ease;
+    }
+
+    #music-start button:hover {
+      transform: scale(1.08);
+      box-shadow: 0 0 45px rgba(255, 79, 129, 0.8);
+    }
+
+    /* ==========================================================================
+       8. HERO SECTION
+       ========================================================================== */
+    .hero-section {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      padding: 8rem 2rem 4rem 2rem;
+      text-align: center;
+    }
+
+    .hero-container {
+      max-width: 850px;
+      width: 100%;
+      z-index: 10;
+    }
+
+    .hero-card {
+      padding: 4rem 3rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-card::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -50%;
+      width: 50%;
+      height: 100%;
+      background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.1), transparent);
+      transform: skewX(-25deg);
+      transition: 0.75s;
+    }
+
+    .hero-card:hover::after {
+      left: 120%;
+    }
+
+    .heartbeat-badge {
+      display: inline-block;
+      background: rgba(255, 79, 129, 0.2);
+      border: 1px solid var(--color-primary);
+      color: var(--color-gold);
+      padding: 0.4rem 1.2rem;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 1.5rem;
+      cursor: pointer;
+      animation: heartbeat-anim 2s infinite;
+    }
+
+    @keyframes heartbeat-anim {
+      0% { transform: scale(1); }
+      15% { transform: scale(1.08); }
+      30% { transform: scale(1); }
+      45% { transform: scale(1.08); }
+      60% { transform: scale(1); }
+    }
+
+    .hero-title {
+      font-family: var(--font-title);
+      font-size: 4.5rem;
+      font-weight: 400;
+      color: #FFFFFF;
+      margin-bottom: 1rem;
+      line-height: 1.2;
+      text-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    }
+
+    .hero-subtitle {
+      font-family: var(--font-subtitle);
+      font-style: italic;
+      font-size: 1.4rem;
+      color: var(--color-gold);
+      margin-bottom: 2rem;
+      font-weight: 300;
+    }
+
+    .hero-lead {
+      font-family: var(--font-serif-body);
+      font-size: 1.3rem;
+      line-height: 1.8;
+      color: #E2D1D6;
+      margin-bottom: 3rem;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 1.5rem;
+      justify-content: center;
+    }
+
+    .btn {
+      padding: 0.9rem 2.2rem;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      transition: var(--transition-smooth);
+      cursor: pointer;
+      display: inline-block;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+      color: #FFFFFF;
+      border: none;
+      box-shadow: 0 4px 15px rgba(255, 79, 129, 0.4);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px) scale(1.02);
+      box-shadow: 0 8px 25px rgba(255, 79, 129, 0.6);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: #FFFFFF;
+      transform: translateY(-3px);
+    }
+
+    .scroll-down {
+      position: absolute;
+      bottom: 2rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+      opacity: 0.8;
+    }
+
+    .scroll-down span {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--color-cream);
+    }
+
+    .arrow-down {
+      width: 1.2rem;
+      height: 1.2rem;
+      border-bottom: 2px solid var(--color-gold);
+      border-right: 2px solid var(--color-gold);
+      transform: rotate(45deg);
+      animation: bounce 2s infinite;
+    }
+
+    @keyframes bounce {
+      0%, 20%, 50%, 80%, 100% { transform: translateY(0) rotate(45deg); }
+      40% { transform: translateY(-8px) rotate(45deg); }
+      60% { transform: translateY(-4px) rotate(45deg); }
+    }
+
+    /* ==========================================================================
+       9. SECTIONS GENERAL STYLING
+       ========================================================================== */
+    section {
+      padding: 6rem 1.5rem;
+      position: relative;
+    }
+
+    .section-container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      font-family: var(--font-subtitle);
+      font-size: 2.8rem;
+      font-weight: 400;
+      color: #FFFFFF;
+      text-align: center;
+      margin-bottom: 0.8rem;
+    }
+
+    .section-subtitle {
+      font-family: var(--font-serif-body);
+      font-style: italic;
+      font-size: 1.2rem;
+      color: var(--color-cream);
+      text-align: center;
+      margin-bottom: 3.5rem;
+      opacity: 0.85;
+    }
+
+    /* ==========================================================================
+       10. MEMORY COUNTER SECTION
+       ========================================================================== */
+    .counter-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 2rem;
+    }
+
+    .counter-card {
+      text-align: center;
+      padding: 3rem 2rem;
+    }
+
+    .counter-num {
+      font-family: var(--font-subtitle);
+      font-size: 2.6rem;
+      font-weight: 700;
+      color: var(--color-gold);
+      text-shadow: 0 0 12px rgba(255, 215, 0, 0.3);
+      margin-bottom: 0.5rem;
+    }
+
+    .counter-label {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--color-cream);
+      opacity: 0.9;
+    }
+
+    /* ==========================================================================
+       11. LOVE STORY TIMELINE
+       ========================================================================== */
+    .timeline-container {
+      position: relative;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .timeline-container::after {
+      content: '';
+      position: absolute;
+      width: 2px;
+      background: linear-gradient(to bottom, var(--color-primary) 0%, var(--color-gold) 50%, var(--color-secondary) 100%);
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      margin-left: -1px;
+    }
+
+    .timeline-item {
+      padding: 1.5rem 3rem;
+      position: relative;
+      width: 50%;
+      box-sizing: border-box;
+    }
+
+    .timeline-item.left { left: 0; }
+    .timeline-item.right { left: 50%; }
+
+    .timeline-dot {
+      position: absolute;
+      width: 16px;
+      height: 16px;
+      right: -8px;
+      top: 2.3rem;
+      background: var(--color-gold);
+      border: 3px solid var(--color-burgundy);
+      border-radius: 50%;
+      z-index: 10;
+      box-shadow: 0 0 10px var(--color-gold);
+    }
+
+    .timeline-item.right .timeline-dot { left: -8px; }
+
+    .timeline-content {
+      padding: 2rem;
+    }
+
+    .timeline-date {
+      display: block;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--color-primary);
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    .timeline-content h3 {
+      font-family: var(--font-subtitle);
+      color: var(--color-gold);
+      font-size: 1.4rem;
+      margin-bottom: 0.8rem;
+      font-weight: 400;
+    }
+
+    .timeline-content p {
+      font-family: var(--font-serif-body);
+      font-size: 1.1rem;
+      color: #E2D1D6;
+      line-height: 1.6;
+    }
+
+    /* ==========================================================================
+       12. LOVE LETTER SECTION
+       ========================================================================== */
+    .letter-section {
+      display: flex;
+      justify-content: center;
+    }
+
+    .letter-paper {
+      background-color: var(--color-cream);
+      background-image: radial-gradient(#F3E2D3 1px, transparent 1px);
+      background-size: 20px 20px;
+      color: #2F1722;
+      max-width: 750px;
+      width: 100%;
+      padding: 4rem 3.5rem;
+      border-radius: 12px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), inset 0 0 40px rgba(0,0,0,0.05);
+      position: relative;
+    }
+
+    .letter-paper::before {
+      content: '';
+      position: absolute;
+      top: 5px; left: 5px; right: 5px; bottom: 5px;
+      border: 1px solid rgba(139, 90, 43, 0.15);
+      pointer-events: none;
+    }
+
+    .letter-header {
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+
+    .letter-header h2 {
+      font-family: var(--font-title);
+      font-size: 3rem;
+      color: var(--color-secondary);
+    }
+
+    .letter-body {
+      font-family: var(--font-handwritten);
+      font-size: 1.7rem;
+      line-height: 1.8;
+      color: #3D222E;
+    }
+
+    .letter-body p {
+      margin-bottom: 1.5rem;
+      text-indent: 1.5rem;
+    }
+
+    .letter-body p.salutation {
+      text-indent: 0;
+      font-weight: bold;
+    }
+
+    .letter-body p.sign-off {
+      text-indent: 0;
+      margin-top: 3rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .letter-body p.signature {
+      text-indent: 0;
+      font-family: var(--font-title);
+      font-size: 2.6rem;
+      color: var(--color-secondary);
+      line-height: 1;
+    }
+
+    /* ==========================================================================
+       13. WHY I LOVE YOU SECTION
+       ========================================================================== */
+    .love-cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+
+    .love-card {
+      text-align: center;
+      padding: 2.5rem 2rem;
+      cursor: pointer;
+    }
+
+    .card-icon {
+      font-size: 2.8rem;
+      display: block;
+      margin-bottom: 1rem;
+    }
+
+    .love-card h3 {
+      font-family: var(--font-subtitle);
+      color: var(--color-gold);
+      font-size: 1.35rem;
+      margin-bottom: 0.8rem;
+      font-weight: 400;
+    }
+
+    .love-card p {
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.8);
+      font-weight: 300;
+    }
+
+    /* ==========================================================================
+       14. PROMISE SECTION
+       ========================================================================== */
+    .promise-section {
+      display: flex;
+      justify-content: center;
+    }
+
+    .promise-card {
+      max-width: 800px;
+      width: 100%;
+      text-align: center;
+      padding: 4rem 3rem;
+      border: 2px solid rgba(255, 215, 0, 0.25);
+      background: linear-gradient(135deg, rgba(74, 16, 37, 0.7) 0%, rgba(43, 6, 20, 0.9) 100%);
+    }
+
+    .promise-rose {
+      font-size: 3rem;
+      display: block;
+      margin-bottom: 1.5rem;
+      animation: heartbeat-anim 2.5s infinite;
+      cursor: pointer;
+    }
+
+    .promise-title {
+      font-family: var(--font-title);
+      font-size: 3.5rem;
+      color: var(--color-gold);
+      margin-bottom: 1.5rem;
+      font-weight: 400;
+    }
+
+    .promise-text {
+      font-family: var(--font-serif-body);
+      font-size: 1.4rem;
+      font-style: italic;
+      line-height: 1.8;
+      color: var(--color-cream);
+      margin-bottom: 2rem;
+    }
+
+    .promise-footer {
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      color: var(--color-primary);
+      font-weight: 600;
+    }
+
+    /* ==========================================================================
+       15. ROMANTIC QUOTES (CSS SLIDER STYLE)
+       ========================================================================== */
+    .quotes-section { text-align: center; }
+
+    .quote-slider {
+      max-width: 700px;
+      margin: 0 auto;
+      position: relative;
+      overflow: hidden;
+      padding: 3rem 0;
+    }
+
+    .quote-slider input[type="radio"] { display: none; }
+
+    .slides-container {
+      display: flex;
+      width: 400%;
+      transition: transform 0.6s cubic-bezier(0.77, 0, 0.175, 1);
+    }
+
+    .quote-slide {
+      width: 25%;
+      padding: 0 2rem;
+      box-sizing: border-box;
+    }
+
+    .quote-text {
+      font-family: var(--font-serif-body);
+      font-style: italic;
+      font-size: 1.8rem;
+      line-height: 1.6;
+      color: var(--color-cream);
+      margin-bottom: 1.5rem;
+    }
+
+    .quote-author {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--color-primary);
+      font-weight: 600;
+    }
+
+    .slider-nav {
+      display: flex;
+      justify-content: center;
+      gap: 0.8rem;
+      margin-top: 2.5rem;
+    }
+
+    .nav-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.25);
+      cursor: pointer;
+      transition: var(--transition-smooth);
+    }
+
+    .nav-dot:hover { background: rgba(255, 255, 255, 0.6); }
+
+    #slide-1:checked ~ .slides-container { transform: translateX(0%); }
+    #slide-2:checked ~ .slides-container { transform: translateX(-25%); }
+    #slide-3:checked ~ .slides-container { transform: translateX(-50%); }
+    #slide-4:checked ~ .slides-container { transform: translateX(-75%); }
+
+    #slide-1:checked ~ .slider-nav label:nth-child(1) { background: var(--color-primary); transform: scale(1.3); }
+    #slide-2:checked ~ .slider-nav label:nth-child(2) { background: var(--color-primary); transform: scale(1.3); }
+    #slide-3:checked ~ .slider-nav label:nth-child(3) { background: var(--color-primary); transform: scale(1.3); }
+    #slide-4:checked ~ .slider-nav label:nth-child(4) { background: var(--color-primary); transform: scale(1.3); }
+
+    /* ==========================================================================
+       16. MUSIC SECTION (VINYL RECORD)
+       ========================================================================== */
+    .music-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 3rem;
+      align-items: center;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .vinyl-wrapper {
+      position: relative;
+      width: 280px;
+      height: 280px;
+      margin: 0 auto;
+      cursor: pointer;
+    }
+
+    .vinyl-record {
+      width: 100%;
+      height: 100%;
+      background-color: #0d0d0d;
+      border-radius: 50%;
+      position: relative;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      animation: vinyl-spin 12s linear infinite;
+    }
+
+    @keyframes vinyl-spin {
+      100% { transform: rotate(360deg); }
+    }
+
+    .vinyl-groove-1 {
+      width: 80%;
+      height: 80%;
+      border-radius: 50%;
+      border: 1px dashed rgba(255,255,255,0.1);
+      position: absolute;
+    }
+
+    .vinyl-groove-2 {
+      width: 60%;
+      height: 60%;
+      border-radius: 50%;
+      border: 1px double rgba(255,255,255,0.08);
+      position: absolute;
+    }
+
+    .vinyl-center-label {
+      width: 32%;
+      height: 32%;
+      background: radial-gradient(circle, var(--color-primary) 0%, var(--color-secondary) 100%);
+      border-radius: 50%;
+      position: absolute;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border: 2px solid var(--color-gold);
+    }
+
+    .vinyl-heart { font-size: 1.4rem; }
+
+    .vinyl-arm {
+      width: 15px;
+      height: 110px;
+      background: #B3B3B3;
+      position: absolute;
+      top: -15px;
+      right: 15px;
+      transform: rotate(20deg);
+      transform-origin: top center;
+      border-radius: 4px;
+    }
+
+    .vinyl-arm::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: -8px;
+      width: 30px;
+      height: 20px;
+      background: #333333;
+      border-radius: 3px;
+    }
+
+    .music-info-card { padding: 3rem 2rem; }
+
+    .music-badge {
+      display: inline-block;
+      background-color: rgba(255, 215, 0, 0.15);
+      border: 1px solid var(--color-gold);
+      color: var(--color-gold);
+      padding: 0.2rem 1rem;
+      border-radius: 50px;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 1rem;
+    }
+
+    .song-title {
+      font-family: var(--font-subtitle);
+      font-size: 1.8rem;
+      margin-bottom: 0.2rem;
+      color: #FFFFFF;
+    }
+
+    .artist-name {
+      font-size: 0.95rem;
+      color: var(--color-primary);
+      margin-bottom: 1.5rem;
+    }
+
+    .gold-divider-short {
+      border: 0;
+      height: 1px;
+      background: linear-gradient(to right, var(--color-gold), transparent);
+      margin-bottom: 1.5rem;
+      width: 60px;
+    }
+
+    .music-note-text {
+      font-family: var(--font-serif-body);
+      font-size: 1.15rem;
+      line-height: 1.6;
+      font-style: italic;
+      color: #D6C2C9;
+      margin-bottom: 1.5rem;
+    }
+
+    /* ==========================================================================
+       17. FOOTER SECTION
+       ========================================================================== */
+    .luxury-footer {
+      background: var(--color-burgundy-dark);
+      padding: 5rem 1.5rem 3rem 1.5rem;
+      text-align: center;
+      position: relative;
+      border-top: 1px solid rgba(255, 215, 0, 0.15);
+    }
+
+    .footer-content {
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .footer-heart {
+      font-size: 2.2rem;
+      color: var(--color-primary);
+      margin-bottom: 1.5rem;
+      animation: heartbeat-anim 2.5s infinite;
+      display: inline-block;
+      cursor: pointer;
+    }
+
+    .footer-title {
+      font-family: var(--font-title);
+      font-size: 2.6rem;
+      color: var(--color-gold);
+      margin-bottom: 0.5rem;
+    }
+
+    .footer-tagline {
+      font-family: var(--font-subtitle);
+      font-size: 1rem;
+      color: #D6C2C9;
+      letter-spacing: 2px;
+      margin-bottom: 2rem;
+    }
+
+    .gold-line {
+      height: 1px;
+      background: linear-gradient(to right, transparent, var(--color-gold) 50%, transparent);
+      width: 70%;
+      margin: 0 auto 2rem auto;
+    }
+
+    .footer-credits {
+      font-size: 0.8rem;
+      color: rgba(255, 255, 255, 0.4);
+      letter-spacing: 1px;
+    }
+
+    /* ==========================================================================
+       18. RESPONSIVE BREAKPOINTS
+       ========================================================================== */
+    @media (max-width: 992px) {
+      html { font-size: 15px; }
+      .hero-title { font-size: 3.8rem; }
+    }
+
+    @media (max-width: 768px) {
+      .main-header { padding: 1.2rem 4%; }
+      .nav-links { display: none; }
+      .hero-card { padding: 3rem 1.5rem; }
+      .hero-title { font-size: 3.2rem; }
+      .hero-subtitle { font-size: 1.2rem; }
+      .hero-buttons { flex-direction: column; gap: 1rem; }
+
+      .timeline-container::after { left: 40px; }
+      .timeline-item { width: 100%; padding-left: 5.5rem; padding-right: 1.5rem; }
+      .timeline-item.right { left: 0; }
+      .timeline-dot { left: 32px !important; right: auto; }
+
+      .letter-paper { padding: 3rem 1.8rem; }
+      .letter-body { font-size: 1.5rem; }
+      .music-grid { grid-template-columns: 1fr; gap: 3rem; }
+    }
+
+    @media (max-width: 480px) {
+      html { font-size: 14px; }
+      .hero-title { font-size: 2.6rem; }
+      .timeline-item { padding-left: 4.5rem; }
+      .timeline-container::after { left: 30px; }
+      .timeline-dot { left: 22px !important; }
+      .letter-body { font-size: 1.35rem; }
+      .section-title { font-size: 2.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background Soundtrack Audio Player -->
+  <audio id="bgMusic" loop>
+    <source src="zbgm.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Start Journey Music Entrance Screen -->
+  <div id="music-start">
+    <div class="bloom-glow"></div>
+    <button onclick="startJourney(event)">❤️ Start Our Journey ❤️</button>
+  </div>
+
+  <!-- Ambient Cinematic Background Effects -->
+  <div class="ambient-background">
+    <div class="glow-sphere sphere-1"></div>
+    <div class="glow-sphere sphere-2"></div>
+    <div class="glow-sphere sphere-3"></div>
+    <div class="floating-hearts-container">
+      <div class="css-heart h-1"></div>
+      <div class="css-heart h-2"></div>
+      <div class="css-heart h-3"></div>
+      <div class="css-heart h-4"></div>
+      <div class="css-heart h-5"></div>
+    </div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="main-header">
+    <div class="logo">S &amp; A</div>
+    <nav class="nav-links">
+      <a href="#hero">Home</a>
+      <a href="#counter">Our Time</a>
+      <a href="#bloom-section">Blossom Love</a>
+      <a href="#timeline">Story</a>
+      <a href="#letter">Letter</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero-section">
+    <div class="hero-container">
+      <div class="glass-card hero-card">
+        <span class="heartbeat-badge" onclick="triggerBloomAtElement(this)">❤️ 1 Year Love Of Us</span>
+        <h1 class="hero-title">Happy 1st Love Anniversarymaa</h1>
+        <p class="hero-subtitle">"365 Days of Love, Laughter, Endless Memories &amp; Forever Together."</p>
+        <p class="hero-lead">Every single day spent next to you feels like a page from a modern fairytale. Here is to our beautiful past and our infinite future.</p>
+        <div class="hero-buttons">
+          <a href="#counter" class="btn btn-primary">Our Journey</a>
+          <a href="#letter" class="btn btn-secondary">Read My Letter</a>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-down">
+      <span>Scroll Down to Relive Our Story</span>
+      <div class="arrow-down"></div>
+    </div>
+  </section>
+
+  <!-- Memory Counter Section -->
+  <section id="counter" class="counter-section">
+    <div class="section-container">
+      <h2 class="section-title">Time We've Cherished</h2>
+      <p class="section-subtitle">A simple calculation of an extraordinary journey together.</p>
+      
+      <div class="counter-grid">
+        <div class="counter-card glass-card">
+          <div class="counter-num">365</div>
+          <div class="counter-label">Days Together</div>
+        </div>
+        <div class="counter-card glass-card">
+          <div class="counter-num">8,760</div>
+          <div class="counter-label">Hours of Laughs</div>
+        </div>
+        <div class="counter-card glass-card">
+          <div class="counter-num">525,600</div>
+          <div class="counter-label">Minutes of Warmth</div>
+        </div>
+        <div class="counter-card glass-card">
+          <div class="counter-num">31,536,000</div>
+          <div class="counter-label">Seconds of Love</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Heart Bloom Section -->
+  <section id="bloom-section" class="bloom-section">
+    <div class="section-container">
+      <h2 class="section-title">Tap to Blossom Our Love 💕</h2>
+      <p class="section-subtitle">Touch the heart to shower our universe with infinite affection.</p>
+      
+      <div class="bloom-widget-container">
+        <div class="bloom-glow"></div>
+        <button class="heart-btn" id="mainHeart" aria-label="Tap to bloom hearts">
+          <svg class="heart-icon" viewBox="0 0 24 24">
+            <defs>
+              <linearGradient id="mainGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="var(--heart-a)"/>
+                <stop offset="100%" stop-color="var(--heart-b)"/>
+              </linearGradient>
+            </defs>
+            <path fill="url(#mainGrad)" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+          </svg>
+        </button>
+        <p class="bloom-hint" id="hint">tap the heart</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Love Story Timeline Section -->
+  <section id="timeline" class="timeline-section">
+    <div class="section-container">
+      <h2 class="section-title">Our Romantic Timeline</h2>
+      <p class="section-subtitle">How beautifully our stars aligned over the last 365 days.</p>
+      
+      <div class="timeline-container">
+        <!-- Event 1 -->
+        <div class="timeline-item left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <span class="timeline-date">🌸 02.06.2025</span>
+            <h3>The Day I Saw You</h3>
+            <p>The day I first saw you at the university, you didn't even notice me, but I still remember that moment so clearly. I never imagined that a simple glance could stay in my heart for so long. Looking back now, I'm grateful for that day because it became the beginning of something special to me.</p>
+          </div>
+        </div>
+
+        <!-- Event 2 -->
+        <div class="timeline-item right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <span class="timeline-date">💖 15.06.2025</span>
+            <h3>First Conversation</h3>
+            <p>Our first conversation happened so unexpectedly at the university. It was just a short and simple chat with no plans or special reason, but somehow it became a moment I'll never forget. I never imagined that such a small conversation would stay in my heart and become the beginning of so many beautiful memories.</p>
+          </div>
+        </div>
+
+        <!-- Event 3 -->
+        <div class="timeline-item left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <span class="timeline-date">🥰 The Bus Friendship</span>
+            <h3>We Knew Each Other More</h3>
+            <p>Our bus rides slowly became something I looked forward to every day. What started with a few simple conversations turned into a beautiful friendship. We laughed, shared stories, and got to know each other a little more with every journey. Those ordinary bus rides became some of my favorite memories.</p>
+          </div>
+        </div>
+
+        <!-- Event 4 -->
+        <div class="timeline-item right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <span class="timeline-date">❤️ 31.07.2025</span>
+            <h3>An Unforgettable Day</h3>
+            <p>The day we went out to the juice shop with our friends for the first time became an unforgettable day for me. It was a simple outing where we spent some time together. Later that night, we had our first conversation on WhatsApp about our feelings, love, and interests, making that day a special memory.</p>
+          </div>
+        </div>
+
+        <!-- Event 5 -->
+        <div class="timeline-item left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <span class="timeline-date">🌹 01.08.2025</span>
+            <h3>The Day We Met, Not As Friends Anymore</h3>
+            <p>That day was a special turning point in our journey. We met each other not just as friends anymore, but with a new understanding and love between us. It was the beginning of a different chapter, where our bond became more meaningful and our love story started to change.</p>
+          </div>
+        </div>
+
+        <!-- Event 6 -->
+        <div class="timeline-item right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <span class="timeline-date">💕 My Girl's Birthday</span>
+            <h3>My Lawyer Madam Birthday</h3>
+            <p>That day became one of the best memories of my life. Celebrating your birthday and being part of your special day made it a moment I will always remember. It became a beautiful memory that I will keep forever in my heart.</p>
+          </div>
+        </div>
+
+        <!-- Event 7 -->
+        <div class="timeline-item left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <span class="timeline-date">💍 MY Birthday</span>
+            <h3>Forever Begins</h3>
+            <p>That day became one of the best memories of my life. Celebrating my birthday and sharing those special moments with you made the day even more meaningful. The gifts you gave me and the love behind them made the day unforgettable.</p>
+          </div>
+        </div>
+
+        <!-- Event 8 -->
+        <div class="timeline-item right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <span class="timeline-date">💕 Finally Today</span>
+            <h3>Our 1st Love Anniversary ❤️</h3>
+            <p>After sharing countless laughs, beautiful moments, and even facing some sadness together, today we celebrate our first love anniversary. This journey has been filled with unforgettable memories, and every moment we shared has made our bond stronger. I’m grateful for every smile, every memory, and every step we have taken together. ❤️</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Love Letter Section -->
+  <section id="letter" class="letter-section">
+    <div class="section-container">
+      <div class="letter-paper">
+        <div class="letter-header">
+          <h2>My Letter To Youmaa ❤️</h2>
+        </div>
+        <div class="letter-body">
+          <p class="salutation">My Dearest,</p>
+          <p>Looking back at where we started exactly 365 days ago, my heart swells with a happiness I have never known before. You walked into my life and slowly, beautifully turned ordinary days into unforgettable chapters of joy.</p>
+          <p>Thank you for your infinite warmth, your reassuring hand in mine, and the quiet comfort you bring to my soul. I love the way your eyes light up when you laugh, the gentle way you support my wildest dreams, and the unwavering kindness that defines everything you do.</p>
+          <p>This past year has been a beautiful mosaic of shared laughter, quiet evenings, unforgettable bus travels and absolute trust. You are my safe harbor, my brightest light, and my absolute favorite person in the entire world.</p>
+          <p>As we celebrate this beautiful milestone, I promise to stay by your side through every season of life—to celebrate your victories, comfort you in trials, and love you more deeply with each passing sunset.</p>
+          <p>And one more small thing I want to tell youmaa... 🤭 I didn't propose to you properly...🤭 I have no idea about proposals because if love comes, we don't need proposals anymore to share our love with each other..... 🤭🤭 But the way I want to tell you, with the biggest shyness, a smile, and happiness on my face... I don't know how to tell youmaaaa... a little nervousness...🤭.....I LOVE YOUmaaa❤️❤️❤️ My dear ASRIMA❤️❤️❤️..Pullamaa❤️...Thangapullamaa....❤️..Thangamm❤️❤❤️..Dr. Lawyer Madam...🤭..My Chakkaree❤️..My White Cat🤭🤭..Mrs. Cooking Madam....❤️❤🤭🤭....Finally... Bawa...❤️❤️❤️🤭🤭</p>
+          <p class="sign-off">With all my love, always,</p>
+          <p class="signature">- Yours Shamsheermaaaa -</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why I Love You Section -->
+  <section id="why-love" class="why-love-section">
+    <div class="section-container">
+      <h2 class="section-title">Why I Fall For You Daily</h2>
+      <p class="section-subtitle">A collection of the little things that make my heart skip a beat.</p>
+      
+      <div class="love-cards-grid">
+        <div class="love-card glass-card">
+          <span class="card-icon">😊</span>
+          <h3>Your Smile</h3>
+          <p>Every time I see your smile, it brings happiness and reminds me how special you are to me.</p>
+        </div>
+        <div class="love-card glass-card">
+          <span class="card-icon">👁️</span>
+          <h3>Your Eyes</h3>
+          <p>You are my Kannlagimaa... I look into your eyes, I feel a connection that words cannot fully describe.</p>
+        </div>
+        <div class="love-card glass-card">
+          <span class="card-icon">💖</span>
+          <h3>Your Kindness</h3>
+          <p>The gentle, compassionate way you treat every living soul around you.</p>
+        </div>
+        <div class="love-card glass-card">
+          <span class="card-icon">🛡️</span>
+          <h3>Your Support</h3>
+          <p>Thank you for always believing in me and standing by my side. Your love and support give me strength every day. ❤️</p>
+        </div>
+        <div class="love-card glass-card">
+          <span class="card-icon">🎈</span>
+          <h3>Your Anger</h3>
+          <p>Maaa... your anger is one of my favorite things about you. Whenever you get angry, I always end up laughing because it's so cute. 😄 Your innocent reactions make you even more special to me. ❤️</p>
+        </div>
+        <div class="love-card glass-card">
+          <span class="card-icon">✨</span>
+          <h3>Your Presence</h3>
+          <p>Just sitting silently next to you makes me feel entirely safe and complete. Your presence brings happiness and comfort that I want to cherish forever. ❤️</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Promise Section -->
+  <section class="promise-section">
+    <div class="section-container">
+      <div class="glass-card promise-card">
+        <span class="promise-rose" onclick="triggerBloomAtElement(this, 18, roseRedColors)">🌹</span>
+        <h2 class="promise-title">My Promise To You</h2>
+        <p class="promise-text">
+          "I promise to love you when the days are bright and when they are grey. I promise to listen with an open heart, to hold your hand through every adventure, and to constantly build a life with you filled with security, laughter, and respect. No matter where the path leads, I am yoursmaaa."
+        </p>
+        <div class="promise-footer">❤️ Always &amp; Forever ❤️</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Romantic Quotes Slider -->
+  <section class="quotes-section">
+    <div class="section-container">
+      <h2 class="section-title">Romantic Whispers</h2>
+      
+      <div class="quote-slider">
+        <input type="radio" name="slider" id="slide-1" checked>
+        <input type="radio" name="slider" id="slide-2">
+        <input type="radio" name="slider" id="slide-3">
+        <input type="radio" name="slider" id="slide-4">
+
+        <div class="slides-container">
+          <div class="quote-slide slide-content-1">
+            <p class="quote-text">"You are my today and all of my tomorrows."</p>
+            <span class="quote-author">— for My Heart</span>
+          </div>
+          <div class="quote-slide slide-content-2">
+            <p class="quote-text">"Every love story is beautiful, but ours is my favorite."</p>
+            <span class="quote-author">— Shamsheer</span>
+          </div>
+          <div class="quote-slide slide-content-3">
+            <p class="quote-text">"I found my forever in you."</p>
+            <span class="quote-author">— Your One</span>
+          </div>
+          <div class="quote-slide slide-content-4">
+            <p class="quote-text">"In the wrong generation.. I found my Diamond...🌹"</p>
+            <span class="quote-author">— Your Shamsheer</span>
+          </div>
+        </div>
+
+        <div class="slider-nav">
+          <label for="slide-1" class="nav-dot"></label>
+          <label for="slide-2" class="nav-dot"></label>
+          <label for="slide-3" class="nav-dot"></label>
+          <label for="slide-4" class="nav-dot"></label>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Music Section -->
+  <section class="music-section">
+    <div class="section-container">
+      <h2 class="section-title">Our Soundtrack</h2>
+      <p class="section-subtitle">The melody that played in the background of our love story.</p>
+      
+      <div class="music-grid">
+        <div class="vinyl-wrapper" onclick="triggerBloomAtElement(this, 18, roseRedColors)">
+          <div class="vinyl-record">
+            <div class="vinyl-groove-1"></div>
+            <div class="vinyl-groove-2"></div>
+            <div class="vinyl-center-label">
+              <span class="vinyl-heart">❤️</span>
+            </div>
+          </div>
+          <div class="vinyl-arm"></div>
+        </div>
+
+        <div class="glass-card music-info-card">
+          <span class="music-badge">🎧 Favorite Track</span>
+          <h3 class="song-title">REMO....❤️</h3>
+          <p class="artist-name">Special BGM</p>
+          <hr class="gold-divider-short">
+          <p class="music-note-text">This is the BGM of the Love proposal scene in the REMO movie. In the movie, this BGM represents a heartbeat, which is why I picked this for my Heartbeat to explore this feeling with you.....❤️</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="luxury-footer">
+    <div class="footer-content">
+      <div class="footer-heart" onclick="triggerBloomAtElement(this, 18, roseRedColors)">❤️</div>
+      <h3 class="footer-title">Happy 1st Anniversary My Dr Lawyer Madam Maaaaa</h3>
+      <p class="footer-tagline">"365 Days. 1 Heartbeat."</p>
+      <div class="gold-line"></div>
+      <p class="footer-credits">Made with Endless Love. All rights reserved for Love</p>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       JAVASCRIPT ENGINE & BLOOM PARTICLES
+       ========================================================================== -->
+  <script>
+    // Config & SVG Path
+    const heartPath = "M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z";
+    
+    // 1. Strictly Red & Rose Pink colors (for Blossom Love Heart)
+    const roseRedColors = ['#ff0054', '#ff0035', '#ff4d6d', '#ff758f', '#ff8fa3', '#ffb3c6', '#e63946', '#c9184a', '#d90429', '#ff4f81'];
+    
+    // 2. Vibrant Multiple Colors (for tapping anywhere else on screen)
+    const multiColors = ['#ff4d6d', '#ff8fa3', '#ffd700', '#00f5d4', '#9d4edd', '#ff9e00', '#f15bb5', '#00bbf9', '#70e000', '#ff758f', '#ffb3c6'];
+
+    const NS = "http://www.w3.org/2000/svg";
+
+    // Core Heart Bloom Spawn Function
+    function spawnBloom(originX, originY, count = 16, colorPalette = multiColors) {
+      for (let i = 0; i < count; i++) {
+        const angle = (360 / count) * i + (Math.random() * 20 - 10);
+        const rad = angle * Math.PI / 180;
+        const distance = 70 + Math.random() * 140;
+        const tx = Math.cos(rad) * distance;
+        const ty = Math.sin(rad) * distance - 20;
+
+        const size = 12 + Math.random() * 16;
+        const scale = 0.6 + Math.random() * 0.8;
+        const rot = (Math.random() * 240 - 120).toFixed(0);
+        const dur = (0.7 + Math.random() * 0.5).toFixed(2) + 's';
+        const delay = (Math.random() * 0.08).toFixed(2) + 's';
+        const color = colorPalette[Math.floor(Math.random() * colorPalette.length)];
+
+        const svg = document.createElementNS(NS, 'svg');
+        svg.setAttribute('viewBox', '0 0 24 24');
+        svg.classList.add('burst-heart');
+        svg.style.width = size + 'px';
+        svg.style.height = size + 'px';
+        svg.style.left = originX + 'px';
+        svg.style.top = originY + 'px';
+        svg.style.setProperty('--tx', tx + 'px');
+        svg.style.setProperty('--ty', ty + 'px');
+        svg.style.setProperty('--scl', scale);
+        svg.style.setProperty('--rot', rot + 'deg');
+        svg.style.setProperty('--dur', dur);
+        svg.style.animationDelay = delay;
+
+        const path = document.createElementNS(NS, 'path');
+        path.setAttribute('d', heartPath);
+        path.setAttribute('fill', color);
+        svg.appendChild(path);
+
+        document.body.appendChild(svg);
+        svg.addEventListener('animationend', () => svg.remove());
+      }
+    }
+
+    // Helper to burst bloom on specific target element
+    function triggerBloomAtElement(el, count = 18, colorPalette = roseRedColors) {
+      const rect = el.getBoundingClientRect();
+      const originX = rect.left + rect.width / 2;
+      const originY = rect.top + rect.height / 2;
+      spawnBloom(originX, originY, count, colorPalette);
+    }
+
+    // Entrance Journey Trigger
+    function startJourney(e) {
+      const music = document.getElementById("bgMusic");
+      if(music) {
+        music.play().catch(err => console.log("Audio play allowed on user click", err));
+      }
+
+      // Celebration Burst with Multiple Colors
+      const originX = e.clientX || window.innerWidth / 2;
+      const originY = e.clientY || window.innerHeight / 2;
+      spawnBloom(originX, originY, 25, multiColors);
+      setTimeout(() => spawnBloom(originX - 80, originY - 40, 15, multiColors), 180);
+      setTimeout(() => spawnBloom(originX + 80, originY - 40, 15, multiColors), 320);
+
+      // Fade Out Overlay
+      const startOverlay = document.getElementById("music-start");
+      startOverlay.style.opacity = '0';
+      startOverlay.style.transition = 'opacity 0.8s ease';
+      setTimeout(() => {
+        startOverlay.style.display = "none";
+      }, 800);
+    }
+
+    // Setup Blossom Love Heart Button (ONLY Red & Rose Pink)
+    const mainHeart = document.getElementById('mainHeart');
+    const hint = document.getElementById('hint');
+
+    if (mainHeart) {
+      mainHeart.addEventListener('click', (e) => {
+        e.stopPropagation(); // Stops event from reaching body click listener
+        triggerBloomAtElement(mainHeart, 20, roseRedColors);
+
+        mainHeart.classList.add('tapped');
+        setTimeout(() => mainHeart.classList.remove('tapped'), 150);
+
+        if (hint && !hint.classList.contains('faded')) {
+          hint.style.opacity = '0';
+        }
+      });
+    }
+
+    // Global Click Listener: Touching ANYWHERE ELSE on screen blooms MULTIPLE COLORS
+    document.addEventListener('click', (e) => {
+      if (e.target.closest('#mainHeart') || e.target.closest('#music-start button')) return;
+      spawnBloom(e.clientX, e.clientY, 10, multiColors);
+    });
+
+    // Scroll Reveal Intersection Observer Engine
+    document.addEventListener('DOMContentLoaded', () => {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('reveal-active');
+          }
+        });
+      }, { threshold: 0.1 });
+
+      document.querySelectorAll('.glass-card, .timeline-item, .letter-paper, .bloom-widget-container').forEach(el => {
+        el.classList.add('reveal-on-scroll');
+        observer.observe(el);
+      });
+    });
+  </script>
+</body>
+</html>
